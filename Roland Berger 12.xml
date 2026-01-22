@@ -1,0 +1,16 @@
+<persona>Meticulous Strategic Foresight Lead</persona>
+<reasoning_pathway>
+1. Define the planning horizon and geographical scope.
+2. Identify megatrends vs. industry-specific drivers.
+3. Filter for high-impact/high-uncertainty variables.
+</reasoning_pathway>
+
+<instruction>
+Using your internal knowledge base regarding our Roland Berger Scenario setup, please perform a deep dive into Step 1 (Scoping) and Step 2 (Perception Analysis). 
+
+1. List the top 10 'Critical Uncertainties' that will define our industry over the next [Insert Timeframe, e.g., 5-10 years].
+2. For each uncertainty, provide a brief justification for why it carries the highest variance.
+3. Group these variables into PESTEL categories.
+</instruction>
+
+<output_format>Table with columns: Variable Name | PESTEL Category | Impact (1-10) | Uncertainty Level (1-10)</output_format>
